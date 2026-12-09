@@ -1,7 +1,9 @@
 # Ex.06 Design of a Standard Calculator
 
 Name : Krishna Prasath P
+
 Register Number : 26017238
+
 Department : Information Technology
 
 ## AIM:
