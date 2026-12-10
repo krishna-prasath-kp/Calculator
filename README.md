@@ -206,7 +206,7 @@ document.addEventListener("keydown", (e) => {
   else if (e.key === "Escape" || e.key.toLowerCase() === "c") clearAll();
 });
 ```
-## WEBISTE URL :
+## WEBSITE URL :
 
 https://webcalculator.wasmer.app/
 
